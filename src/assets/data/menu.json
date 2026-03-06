@@ -1,0 +1,353 @@
+{
+  "menuItems": [
+    {
+      "id": 1, "name": "Crispy Calamari", "category": "starters",
+      "description": "Golden-fried squid rings served with lemon aioli and tangy marinara dipping sauce. Light, crispy and addictive.",
+      "price": 12.99, "rating": 4.8, "reviewCount": 142,
+      "badge": "rec", "badgeLabel": "Chef's Pick",
+      "tags": ["Seafood", "Fried", "Gluten"],
+      "ingredients": ["Squid rings", "Seasoned flour", "Lemon aioli", "Marinara sauce", "Fresh lemon"],
+      "calories": 320, "prepTime": 12, "isAvailable": true,
+      "image": "https://images.unsplash.com/photo-1599487488170-d11ec9c172f0?w=600&q=80"
+    },
+    {
+      "id": 2, "name": "Bruschetta Trio", "category": "starters",
+      "description": "Three classic Italian-style toasted breads topped with tomato-basil, wild mushroom-truffle, and smoked salmon spreads.",
+      "price": 9.99, "rating": 4.6, "reviewCount": 98,
+      "badge": "veg", "badgeLabel": "Vegetarian",
+      "tags": ["Vegetarian", "Italian", "Toast"],
+      "ingredients": ["Sourdough bread", "Roma tomatoes", "Fresh basil", "Wild mushrooms", "Truffle oil", "Smoked salmon"],
+      "calories": 280, "prepTime": 10, "isAvailable": true,
+      "image": "https://images.unsplash.com/photo-1572695157366-5e585ab2b69f?w=600&q=80"
+    },
+    {
+      "id": 3, "name": "Soup du Jour", "category": "starters",
+      "description": "Today's freshly prepared soup crafted from seasonal ingredients with artisan bread on the side.",
+      "price": 8.50, "rating": 4.5, "reviewCount": 67,
+      "badge": "new", "badgeLabel": "Daily",
+      "tags": ["Seasonal", "Warm", "Vegetarian"],
+      "ingredients": ["Seasonal vegetables", "Cream", "Herbs", "Artisan bread"],
+      "calories": 220, "prepTime": 8, "isAvailable": true,
+      "image": "https://images.unsplash.com/photo-1547592166-23ac45744acd?w=600&q=80"
+    },
+    {
+      "id": 4, "name": "Prawn Cocktail", "category": "starters",
+      "description": "Chilled tiger prawns over shredded iceberg lettuce with our signature Marie Rose sauce and a lemon wedge.",
+      "price": 14.99, "rating": 4.9, "reviewCount": 203,
+      "badge": "rec", "badgeLabel": "Signature",
+      "tags": ["Seafood", "Cold", "Classic"],
+      "ingredients": ["Tiger prawns", "Iceberg lettuce", "Marie Rose sauce", "Lemon", "Paprika"],
+      "calories": 180, "prepTime": 10, "isAvailable": true,
+      "image": "https://images.unsplash.com/photo-1565557623262-b51c2513a641?w=600&q=80"
+    },
+    {
+      "id": 5, "name": "Chicken Satay", "category": "starters",
+      "description": "Marinated grilled chicken skewers with a rich peanut-coconut dipping sauce. A beloved South-East Asian classic.",
+      "price": 11.50, "rating": 4.7, "reviewCount": 175,
+      "badge": "hot", "badgeLabel": "Popular",
+      "tags": ["Chicken", "Grilled", "Peanut"],
+      "ingredients": ["Free-range chicken", "Lemongrass", "Coconut milk", "Peanut sauce", "Cucumber relish"],
+      "calories": 310, "prepTime": 15, "isAvailable": true,
+      "image": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600&q=80"
+    },
+    {
+      "id": 6, "name": "Mushroom Arancini", "category": "starters",
+      "description": "Crispy risotto balls filled with wild mushroom and parmesan on a bed of roasted tomato coulis.",
+      "price": 10.99, "rating": 4.6, "reviewCount": 89,
+      "badge": "veg", "badgeLabel": "Vegetarian",
+      "tags": ["Vegetarian", "Italian", "Crispy"],
+      "ingredients": ["Arborio rice", "Wild mushrooms", "Parmesan", "Mozzarella", "Tomato coulis"],
+      "calories": 340, "prepTime": 18, "isAvailable": true,
+      "image": "https://images.unsplash.com/photo-1625944525533-473f1a3d54e7?w=600&q=80"
+    },
+    {
+      "id": 7, "name": "Signature Lamb Rack", "category": "main",
+      "description": "French-trimmed lamb rack, slow-roasted to perfection, served with rosemary jus, truffle-mashed potato and seasonal greens.",
+      "price": 42.00, "rating": 5.0, "reviewCount": 312,
+      "badge": "rec", "badgeLabel": "Signature",
+      "tags": ["Lamb", "Roasted", "Gluten-Free"],
+      "ingredients": ["French-trimmed lamb rack", "Rosemary", "Garlic", "Truffle", "Mashed potato", "Seasonal greens"],
+      "calories": 680, "prepTime": 35, "isAvailable": true,
+      "image": "https://images.unsplash.com/photo-1544025162-d76694265947?w=600&q=80"
+    },
+    {
+      "id": 8, "name": "Atlantic Salmon", "category": "main",
+      "description": "Pan-seared Scottish salmon fillet with lemon-caper butter, wilted spinach and crispy new potatoes.",
+      "price": 34.00, "rating": 4.8, "reviewCount": 241,
+      "badge": "rec", "badgeLabel": "Chef's Pick",
+      "tags": ["Fish", "Pan-seared", "Omega-3"],
+      "ingredients": ["Scottish salmon", "Capers", "Lemon butter", "Baby spinach", "New potatoes", "Dill"],
+      "calories": 520, "prepTime": 20, "isAvailable": true,
+      "image": "https://images.unsplash.com/photo-1467003909585-2f8a72700288?w=600&q=80"
+    },
+    {
+      "id": 9, "name": "Beef Tenderloin", "category": "main",
+      "description": "8 oz centre-cut beef tenderloin with red wine reduction, bone marrow butter and roasted root vegetables.",
+      "price": 48.00, "rating": 4.9, "reviewCount": 389,
+      "badge": "hot", "badgeLabel": "Best Seller",
+      "tags": ["Beef", "Premium", "Steak"],
+      "ingredients": ["Beef tenderloin", "Red wine jus", "Bone marrow", "Root vegetables", "Thyme"],
+      "calories": 750, "prepTime": 30, "isAvailable": true,
+      "image": "https://images.unsplash.com/photo-1546833998-877b37c2e5c6?w=600&q=80"
+    },
+    {
+      "id": 10, "name": "Roast Chicken Supreme", "category": "main",
+      "description": "Free-range chicken breast, oven-roasted with herbs and garlic, served with creamy dauphinoise potato and green beans.",
+      "price": 28.00, "rating": 4.6, "reviewCount": 198,
+      "badge": null, "badgeLabel": "",
+      "tags": ["Chicken", "Roasted", "Classic"],
+      "ingredients": ["Free-range chicken", "Garlic", "Tarragon", "Dauphinoise potato", "Green beans"],
+      "calories": 580, "prepTime": 25, "isAvailable": true,
+      "image": "https://images.unsplash.com/photo-1598103442097-8b74394b95c3?w=600&q=80"
+    },
+    {
+      "id": 11, "name": "Lobster Thermidor", "category": "main",
+      "description": "Half Canadian lobster baked in a rich cognac-cream sauce with gruyère cheese, served with saffron rice.",
+      "price": 65.00, "rating": 5.0, "reviewCount": 156,
+      "badge": "rec", "badgeLabel": "Premium",
+      "tags": ["Lobster", "Seafood", "Luxury"],
+      "ingredients": ["Canadian lobster", "Cognac", "Cream", "Gruyère", "Saffron rice", "Fresh herbs"],
+      "calories": 620, "prepTime": 40, "isAvailable": true,
+      "image": "https://images.unsplash.com/photo-1559737558-2f5a35f4523b?w=600&q=80"
+    },
+    {
+      "id": 12, "name": "Mushroom Wellington", "category": "main",
+      "description": "Golden puff pastry encasing wild mushrooms, spinach and goat cheese with a red wine sauce.",
+      "price": 26.00, "rating": 4.7, "reviewCount": 134,
+      "badge": "veg", "badgeLabel": "Vegetarian",
+      "tags": ["Vegetarian", "Pastry", "Mushroom"],
+      "ingredients": ["Puff pastry", "Wild mushrooms", "Baby spinach", "Goat cheese", "Red wine sauce"],
+      "calories": 480, "prepTime": 28, "isAvailable": true,
+      "image": "https://images.unsplash.com/photo-1565958011703-44f9829ba187?w=600&q=80"
+    },
+    {
+      "id": 13, "name": "Butter Chicken", "category": "curries",
+      "description": "Tender chicken simmered in a velvety tomato-cream-fenugreek sauce. The king of curries. Served with naan or rice.",
+      "price": 19.99, "rating": 4.9, "reviewCount": 456,
+      "badge": "hot", "badgeLabel": "Fan Favourite",
+      "tags": ["Chicken", "Mild", "Creamy"],
+      "ingredients": ["Chicken", "Tomato", "Cream", "Fenugreek", "Garam masala", "Butter", "Cardamom"],
+      "calories": 520, "prepTime": 20, "isAvailable": true,
+      "image": "https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?w=600&q=80"
+    },
+    {
+      "id": 14, "name": "Lamb Rogan Josh", "category": "curries",
+      "description": "Slow-braised Kashmiri lamb with whole spices and aromatic gravy. Bold, warming and intensely flavourful.",
+      "price": 22.99, "rating": 4.8, "reviewCount": 287,
+      "badge": "spicy", "badgeLabel": "Spicy",
+      "tags": ["Lamb", "Kashmiri", "Spicy"],
+      "ingredients": ["Lamb", "Kashmiri chillies", "Fennel seeds", "Ginger", "Whole spices", "Yoghurt"],
+      "calories": 590, "prepTime": 35, "isAvailable": true,
+      "image": "https://images.unsplash.com/photo-1574653853027-5382a3d23a15?w=600&q=80"
+    },
+    {
+      "id": 15, "name": "Paneer Tikka Masala", "category": "curries",
+      "description": "Grilled cottage cheese cubes in rich spiced tomato-onion masala. Fragrant, hearty and vegetarian.",
+      "price": 17.99, "rating": 4.7, "reviewCount": 312,
+      "badge": "veg", "badgeLabel": "Vegetarian",
+      "tags": ["Vegetarian", "Paneer", "Masala"],
+      "ingredients": ["Paneer", "Tomato", "Onion", "Bell peppers", "Cream", "Tikka spices"],
+      "calories": 440, "prepTime": 18, "isAvailable": true,
+      "image": "https://images.unsplash.com/photo-1565557623262-b51c2513a641?w=600&q=80"
+    },
+    {
+      "id": 16, "name": "Prawn Malabar Curry", "category": "curries",
+      "description": "Plump prawns in a tangy coconut-tamarind-tomato sauce with curry leaves and mustard seeds.",
+      "price": 24.99, "rating": 4.8, "reviewCount": 198,
+      "badge": "rec", "badgeLabel": "Coastal Special",
+      "tags": ["Seafood", "Coconut", "Coastal"],
+      "ingredients": ["Tiger prawns", "Coconut milk", "Tamarind", "Curry leaves", "Mustard seeds", "Kokum"],
+      "calories": 380, "prepTime": 20, "isAvailable": true,
+      "image": "https://images.unsplash.com/photo-1565299543923-37dd37887442?w=600&q=80"
+    },
+    {
+      "id": 17, "name": "Dal Makhani", "category": "curries",
+      "description": "Black lentils slow-cooked overnight with butter and cream. Rich, smoky and comforting classic from Punjab.",
+      "price": 14.99, "rating": 4.6, "reviewCount": 267,
+      "badge": "veg", "badgeLabel": "Vegetarian",
+      "tags": ["Lentils", "Creamy", "Punjabi"],
+      "ingredients": ["Black lentils", "Kidney beans", "Butter", "Cream", "Tomatoes", "Ginger", "Garlic"],
+      "calories": 420, "prepTime": 25, "isAvailable": true,
+      "image": "https://images.unsplash.com/photo-1546833998-877b37c2e5c6?w=600&q=80"
+    },
+    {
+      "id": 18, "name": "Chicken Vindaloo", "category": "curries",
+      "description": "Fiery Goan-style chicken curry with vinegar, garlic and red chillies. Not for the faint-hearted.",
+      "price": 20.99, "rating": 4.5, "reviewCount": 178,
+      "badge": "spicy", "badgeLabel": "Very Spicy",
+      "tags": ["Chicken", "Goan", "Very Spicy"],
+      "ingredients": ["Chicken", "Kashmiri chillies", "Vinegar", "Garlic", "Mustard seeds", "Cumin"],
+      "calories": 480, "prepTime": 25, "isAvailable": true,
+      "image": "https://images.unsplash.com/photo-1631452180519-c014fe946bc7?w=600&q=80"
+    },
+    {
+      "id": 19, "name": "Mango Lassi", "category": "beverages",
+      "description": "Chilled blend of ripe Alphonso mangoes, creamy yoghurt, cardamom and rose water. Refreshing and indulgent.",
+      "price": 5.99, "rating": 4.8, "reviewCount": 412,
+      "badge": "rec", "badgeLabel": "House Favourite",
+      "tags": ["Non-Alcoholic", "Chilled", "Mango"],
+      "ingredients": ["Alphonso mango", "Full-fat yoghurt", "Cardamom", "Rose water", "Honey"],
+      "calories": 210, "prepTime": 5, "isAvailable": true,
+      "image": "https://images.unsplash.com/photo-1553361371-9b22f78e8b1d?w=600&q=80"
+    },
+    {
+      "id": 20, "name": "Fresh Lemon Mint Cooler", "category": "beverages",
+      "description": "Hand-squeezed lemon juice, crushed mint, ginger syrup and sparkling water. Perfect for a hot day.",
+      "price": 4.99, "rating": 4.7, "reviewCount": 234,
+      "badge": "veg", "badgeLabel": "Refreshing",
+      "tags": ["Non-Alcoholic", "Citrus", "Fresh"],
+      "ingredients": ["Fresh lemon", "Mint", "Ginger syrup", "Sparkling water", "Ice"],
+      "calories": 80, "prepTime": 4, "isAvailable": true,
+      "image": "https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?w=600&q=80"
+    },
+    {
+      "id": 21, "name": "Masala Chai", "category": "beverages",
+      "description": "Traditional spiced milk tea brewed with ginger, cardamom, cinnamon and cloves. Served piping hot.",
+      "price": 3.99, "rating": 4.9, "reviewCount": 534,
+      "badge": "hot", "badgeLabel": "Classic",
+      "tags": ["Hot", "Tea", "Spiced"],
+      "ingredients": ["Assam tea leaves", "Full-fat milk", "Ginger", "Cardamom", "Cinnamon", "Cloves"],
+      "calories": 120, "prepTime": 6, "isAvailable": true,
+      "image": "https://images.unsplash.com/photo-1571934811356-5cc061b6821f?w=600&q=80"
+    },
+    {
+      "id": 22, "name": "Virgin Mojito", "category": "beverages",
+      "description": "Fresh lime, mint, sugar syrup and sparkling water over crushed ice. A timeless non-alcoholic classic.",
+      "price": 5.50, "rating": 4.6, "reviewCount": 321,
+      "badge": null, "badgeLabel": "",
+      "tags": ["Non-Alcoholic", "Minty", "Lime"],
+      "ingredients": ["Fresh lime", "Mint leaves", "Sugar syrup", "Sparkling water", "Crushed ice"],
+      "calories": 90, "prepTime": 4, "isAvailable": true,
+      "image": "https://images.unsplash.com/photo-1556679343-c7306c1976bc?w=600&q=80"
+    },
+    {
+      "id": 23, "name": "Hilton Signature Mocktail", "category": "beverages",
+      "description": "Our exclusive blend of passion fruit, lychee, rose syrup, coconut water and basil seeds. Truly unique.",
+      "price": 7.99, "rating": 5.0, "reviewCount": 287,
+      "badge": "rec", "badgeLabel": "Exclusive",
+      "tags": ["Non-Alcoholic", "Tropical", "Signature"],
+      "ingredients": ["Passion fruit", "Lychee", "Rose syrup", "Coconut water", "Basil seeds", "Mint"],
+      "calories": 140, "prepTime": 6, "isAvailable": true,
+      "image": "https://images.unsplash.com/photo-1551024709-8f23befc6f87?w=600&q=80"
+    },
+    {
+      "id": 24, "name": "Cold Brew Coffee", "category": "beverages",
+      "description": "Slow-steeped 18-hour cold brew over ice with a hint of vanilla syrup and oat milk.",
+      "price": 6.50, "rating": 4.7, "reviewCount": 198,
+      "badge": "new", "badgeLabel": "New",
+      "tags": ["Coffee", "Chilled", "Caffeine"],
+      "ingredients": ["Colombian cold brew", "Oat milk", "Vanilla syrup", "Ice"],
+      "calories": 95, "prepTime": 3, "isAvailable": true,
+      "image": "https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=600&q=80"
+    },
+    {
+      "id": 25, "name": "Warm Chocolate Fondant", "category": "desserts",
+      "description": "Decadent dark chocolate lava cake with a molten centre, served with Madagascan vanilla ice cream and gold dust.",
+      "price": 11.99, "rating": 5.0, "reviewCount": 423,
+      "badge": "rec", "badgeLabel": "Must Try",
+      "tags": ["Chocolate", "Warm", "Indulgent"],
+      "ingredients": ["70% dark chocolate", "Butter", "Eggs", "Flour", "Vanilla ice cream", "Gold dust"],
+      "calories": 520, "prepTime": 14, "isAvailable": true,
+      "image": "https://images.unsplash.com/photo-1624353365286-3f8d62daad51?w=600&q=80"
+    },
+    {
+      "id": 26, "name": "Crème Brûlée", "category": "desserts",
+      "description": "Classic French vanilla custard with a crackling caramelised sugar top and fresh seasonal berries.",
+      "price": 10.50, "rating": 4.9, "reviewCount": 312,
+      "badge": "rec", "badgeLabel": "Signature",
+      "tags": ["French", "Vanilla", "Elegant"],
+      "ingredients": ["Double cream", "Egg yolks", "Vanilla pod", "Caster sugar", "Seasonal berries"],
+      "calories": 380, "prepTime": 10, "isAvailable": true,
+      "image": "https://images.unsplash.com/photo-1470124182917-cc6e71b22ecc?w=600&q=80"
+    },
+    {
+      "id": 27, "name": "Gulab Jamun", "category": "desserts",
+      "description": "Soft golden milk-solid dumplings soaked in fragrant rose-cardamom-saffron syrup. Served warm.",
+      "price": 7.99, "rating": 4.8, "reviewCount": 287,
+      "badge": "hot", "badgeLabel": "Popular",
+      "tags": ["Indian", "Sweet", "Warm"],
+      "ingredients": ["Milk solids", "Flour", "Saffron syrup", "Rose water", "Cardamom", "Pistachio"],
+      "calories": 340, "prepTime": 12, "isAvailable": true,
+      "image": "https://images.unsplash.com/photo-1601050690597-df0568f70950?w=600&q=80"
+    },
+    {
+      "id": 28, "name": "Mango Panna Cotta", "category": "desserts",
+      "description": "Silky Italian panna cotta with saffron, topped with Alphonso mango coulis and toasted coconut flakes.",
+      "price": 9.99, "rating": 4.7, "reviewCount": 198,
+      "badge": "veg", "badgeLabel": "Vegetarian",
+      "tags": ["Italian", "Mango", "Chilled"],
+      "ingredients": ["Double cream", "Gelatine", "Saffron", "Alphonso mango", "Coconut flakes"],
+      "calories": 310, "prepTime": 8, "isAvailable": true,
+      "image": "https://images.unsplash.com/photo-1488477181946-6428a0291777?w=600&q=80"
+    },
+    {
+      "id": 29, "name": "Tiramisu", "category": "desserts",
+      "description": "Layers of espresso-soaked ladyfinger biscuits and mascarpone cream, dusted with premium cocoa powder.",
+      "price": 10.99, "rating": 4.8, "reviewCount": 267,
+      "badge": null, "badgeLabel": "",
+      "tags": ["Italian", "Coffee", "Cream"],
+      "ingredients": ["Mascarpone", "Espresso", "Savoiardi", "Egg yolks", "Cocoa powder"],
+      "calories": 420, "prepTime": 8, "isAvailable": true,
+      "image": "https://images.unsplash.com/photo-1571877227200-a0d98ea607e9?w=600&q=80"
+    },
+    {
+      "id": 30, "name": "Kulfi on a Stick", "category": "desserts",
+      "description": "Traditional dense Indian ice cream in pistachio-rose, mango and kesar-pista flavours. A nostalgic favourite.",
+      "price": 6.99, "rating": 4.9, "reviewCount": 312,
+      "badge": "new", "badgeLabel": "New",
+      "tags": ["Indian", "Frozen", "Pistachio"],
+      "ingredients": ["Full-fat milk", "Sugar", "Pistachio", "Rose water", "Saffron", "Cardamom"],
+      "calories": 260, "prepTime": 5, "isAvailable": true,
+      "image": "https://images.unsplash.com/photo-1567206563114-c179ce163baf?w=600&q=80"
+    },
+    {
+      "id": 31, "name": "Hilton Grand Platter", "category": "specials",
+      "description": "Lavish sharing platter — lamb chops, chicken tikka, seekh kebab, tandoori prawns and paneer tikka. For 2–4.",
+      "price": 69.99, "rating": 5.0, "reviewCount": 178,
+      "badge": "rec", "badgeLabel": "Share & Feast",
+      "tags": ["Mixed", "Sharing", "Grilled"],
+      "ingredients": ["Lamb chops", "Chicken tikka", "Seekh kebab", "Tandoori prawns", "Paneer tikka", "Mint chutney"],
+      "calories": 1200, "prepTime": 40, "isAvailable": true,
+      "image": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=600&q=80"
+    },
+    {
+      "id": 32, "name": "Sunday Roast", "category": "specials",
+      "description": "Available Sundays only. Slow-roasted sirloin, Yorkshire pudding, roast potatoes, seasonal veg and rich gravy.",
+      "price": 36.00, "rating": 4.9, "reviewCount": 234,
+      "badge": "hot", "badgeLabel": "Sunday Only",
+      "tags": ["Beef", "Traditional", "Sunday"],
+      "ingredients": ["Sirloin beef", "Yorkshire pudding", "Roast potatoes", "Seasonal vegetables", "Beef gravy"],
+      "calories": 890, "prepTime": 50, "isAvailable": true,
+      "image": "https://images.unsplash.com/photo-1558030089-17eb284f0827?w=600&q=80"
+    },
+    {
+      "id": 33, "name": "Truffle Tagliatelle", "category": "specials",
+      "description": "Fresh tagliatelle with black truffle shavings, aged parmesan, brown butter and a soft-poached quail's egg.",
+      "price": 32.00, "rating": 4.8, "reviewCount": 145,
+      "badge": "rec", "badgeLabel": "Chef's Table",
+      "tags": ["Pasta", "Truffle", "Vegetarian"],
+      "ingredients": ["Fresh tagliatelle", "Black truffle", "Aged parmesan", "Brown butter", "Quail's egg"],
+      "calories": 640, "prepTime": 20, "isAvailable": true,
+      "image": "https://images.unsplash.com/photo-1473093295043-cdd812d0e601?w=600&q=80"
+    },
+    {
+      "id": 34, "name": "Seafood Paella", "category": "specials",
+      "description": "Saffron-infused Bomba rice with tiger prawns, mussels, squid, clams and roasted peppers. Serves 2.",
+      "price": 44.00, "rating": 4.9, "reviewCount": 189,
+      "badge": "new", "badgeLabel": "New This Week",
+      "tags": ["Spanish", "Seafood", "Sharing"],
+      "ingredients": ["Bomba rice", "Saffron", "Tiger prawns", "Mussels", "Squid", "Clams", "Peppers"],
+      "calories": 780, "prepTime": 45, "isAvailable": true,
+      "image": "https://images.unsplash.com/photo-1534080564583-6be75777b70a?w=600&q=80"
+    }
+  ],
+  "categories": [
+    { "key": "all",       "label": "ALL",       "icon": "restaurant_menu", "description": "Browse our complete menu" },
+    { "key": "starters",  "label": "STARTERS",  "icon": "soup_kitchen",   "description": "Light bites & appetizers" },
+    { "key": "main",      "label": "MAIN",       "icon": "dinner_dining",  "description": "Hearty main courses" },
+    { "key": "curries",   "label": "CURRIES",    "icon": "local_fire_department", "description": "Aromatic curries & gravies" },
+    { "key": "beverages", "label": "BEVERAGES",  "icon": "local_bar",      "description": "Drinks & refreshments" },
+    { "key": "desserts",  "label": "DESSERTS",   "icon": "cake",           "description": "Sweet endings" },
+    { "key": "specials",  "label": "SPECIALS",   "icon": "star",           "description": "Chef's special selections" }
+  ]
+}

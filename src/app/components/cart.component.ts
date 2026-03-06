@@ -4,12 +4,12 @@ import { MatButtonModule } from '@angular/material/button';
 import { MatIconModule } from '@angular/material/icon';
 import { MatTableModule } from '@angular/material/table';
 import { MatInputModule } from '@angular/material/input';
+import { RouterLink } from '@angular/router';
 import { CartService } from '../services/cart.service';
 
 @Component({
   selector: 'app-cart',
-  standalone: true,
-  imports: [CommonModule, MatButtonModule, MatIconModule, MatTableModule, MatInputModule],
+  imports: [CommonModule, MatButtonModule, MatIconModule, MatTableModule, MatInputModule, RouterLink],
   template: `
     <div class="cart-container">
       <h1>Shopping Cart</h1>
@@ -34,7 +34,7 @@ import { CartService } from '../services/cart.service';
                 <button mat-icon-button (click)="decreaseQuantity(item.id)" [disabled]="item.quantity <= 1">
                   <mat-icon>remove</mat-icon>
                 </button>
-                <input type="number" [value]="item.quantity" (change)="updateQuantity(item.id, $event)" readonly />
+                <input type="number" [value]="item.quantity" (change)="updateQuantity(item.id, $event)" />
                 <button mat-icon-button (click)="increaseQuantity(item.id)">
                   <mat-icon>add</mat-icon>
                 </button>
@@ -64,7 +64,7 @@ import { CartService } from '../services/cart.service';
             <span>Total:</span>
             <span>{{ '₹' + cartService.totalPrice().toFixed(2) }}</span>
           </div>
-          <button mat-raised-button color="accent" class="checkout-btn">
+          <button mat-raised-button color="accent" class="checkout-btn" [routerLink]="['/checkout']" [disabled]="cartService.itemCount() === 0">
             Proceed to Checkout
           </button>
         </div>
@@ -74,16 +74,15 @@ import { CartService } from '../services/cart.service';
   styles: [`
     .cart-container {
       padding: 24px;
-      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      background: linear-gradient(135deg, #e6f7ff 0%, #ffffff 100%);
       min-height: 100vh;
     }
 
     h1 {
       text-align: center;
-      color: white;
+      color: #036688;
       margin-bottom: 32px;
       font-size: 2.5em;
-      text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
     }
 
     .empty-cart {
@@ -93,7 +92,7 @@ import { CartService } from '../services/cart.service';
       justify-content: center;
       height: 400px;
       color: white;
-      background: rgba(255, 255, 255, 0.1);
+      background: rgba(255, 255, 255, 0.9);
       border-radius: 12px;
       backdrop-filter: blur(10px);
     }
@@ -151,7 +150,7 @@ import { CartService } from '../services/cart.service';
 
     .unit-price {
       margin: 0;
-      color: #764ba2;
+      color: #0b6fa8;
       font-weight: 700;
       font-size: 1.1em;
     }
@@ -180,7 +179,7 @@ import { CartService } from '../services/cart.service';
 
     .item-total p {
       margin: 0;
-      color: #667eea;
+      color: #87CEEB;
       font-weight: 700;
       font-size: 1.2em;
     }
@@ -213,17 +212,17 @@ import { CartService } from '../services/cart.service';
       justify-content: space-between;
       font-size: 1.5em;
       font-weight: 700;
-      color: #764ba2;
+      color: #0b6fa8;
       margin-bottom: 24px;
       padding-bottom: 16px;
-      border-bottom: 2px solid #667eea;
+      border-bottom: 2px solid #87CEEB;
     }
 
     .checkout-btn {
       width: 100%;
       padding: 12px;
       font-size: 1.1em;
-      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      background: linear-gradient(135deg, #87CEEB 0%, #0b6fa8 100%);
       color: white;
     }
 
